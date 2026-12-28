@@ -1,0 +1,42 @@
+PORTAFOLIO DAVID HUERTAS — GUÍA DE IMÁGENES
+
+La foto de perfil ya está incluida en assets/foto-perfil.jpeg.
+
+Para reemplazar los espacios de proyectos, guarda las imágenes dentro de la carpeta assets con estos nombres exactos:
+
+SERPHYA
+- serphya-01.jpg
+- serphya-02.jpg
+- serphya-03.jpg
+
+DAVID CONTENIDO
+- david-01.jpg
+- david-02.jpg
+- david-03.jpg
+
+TU ÓPTICA
+- optica-01.jpg
+- optica-02.jpg
+- optica-03.jpg
+
+LÓPEZ Y ASOCIADOS
+- lopez-01.jpg
+- lopez-02.jpg
+- lopez-03.jpg
+
+FORMATO RECOMENDADO
+- JPG o WEBP.
+- 1600 px de ancho como referencia; calidad alta y peso optimizado (idealmente menos de 700 KB por imagen).
+- Para publicaciones verticales: 4:5 (1080 × 1350 px).
+- Para miniaturas o piezas horizontales: 16:9 (1600 × 900 px).
+- Para carruseles, usa una lámina representativa o una composición de 2–3 láminas, no una captura diminuta de todo el carrusel.
+
+CRITERIO DE SELECCIÓN
+Cada proyecto tiene tres espacios:
+01: la pieza más fuerte o representativa.
+02: una muestra distinta que permita ver diseño, tipografía y composición.
+03: una pieza que muestre el contenido en uso: anuncio, reel, campaña, evento, boletín o publicación.
+
+No uses capturas de pantalla con barras del navegador, menús, notificaciones o textos ilegibles. Exporta la pieza directamente cuando sea posible. Si muestras resultados, oculta datos personales y deja solo la información necesaria.
+
+Para cambiar una imagen, reemplaza el archivo conservando el nombre. No necesitas editar el HTML.
